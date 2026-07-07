@@ -27,7 +27,7 @@ This project is built using the technologies and tools required for its implemen
    ```bash
    cd tala
    ```
-3. Install the required dependencies.
+3. download the required dependencies.
 4. Run the application according to the project's setup instructions.
 
 ## Contributing
